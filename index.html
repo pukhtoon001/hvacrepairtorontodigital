@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HVAC Repair Toronto | #1 Trusted HVAC Repair Near Me | Toronto HVAC Repair</title>
+    <meta name="description" content="Expert HVAC Repair Toronto & Near Me. Furnace, AC, heat pump & duct services in Scarborough & GTA. 24/7 emergency HVAC repair. Call now – fast, affordable service!">
+    <meta name="keywords" content="HVAC Repair Toronto, HVAC Repair Near Me, furnace repair Toronto, AC repair Toronto, heating cooling Toronto, Scarborough HVAC">
+    <link rel="canonical" href="https://torontohavcrepair.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="HVAC Repair Toronto | Trusted HVAC Repair Near Me">
+    <meta property="og:description" content="Expert HVAC repair in Toronto & GTA. 24/7 emergency service. Furnace, AC, heat pumps & more.">
+    <meta property="og:url" content="https://torontohavcrepair.com/">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --red: #c0392b;
+            --red-dark: #96281b;
+            --red-light: #e74c3c;
+            --navy: #1a2233;
+            --navy-light: #243044;
+            --gold: #f39c12;
+            --white: #ffffff;
+            --off-white: #f5f5f5;
+            --gray: #666;
+            --light-gray: #e8e8e8;
+            --text: #222;
+            --font-head: 'Oswald', sans-serif;
+            --font-body: 'Source Sans 3', sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--font-body); color: var(--text); background: var(--white); overflow-x: hidden; }
+
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+
+        /* ─── TOP BAR ─── */
+        .top-bar {
+            background: var(--navy);
+            color: #ccc;
+            font-size: 0.82rem;
+            padding: 7px 0;
+        }
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .top-bar a { color: #ccc; transition: color .2s; }
+        .top-bar a:hover { color: var(--gold); }
+        .top-bar .tb-left, .top-bar .tb-right { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+        .top-bar i { color: var(--red-light); margin-right: 5px; }
+
+        /* ─── HEADER ─── */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 12px rgba(0,0,0,.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 0;
+            gap: 20px;
+        }
+        .logo img { height: 60px; width: auto; }
+
+        nav { display: flex; align-items: center; gap: 4px; }
+        nav a {
+            font-family: var(--font-head);
+            font-size: 0.92rem;
+            font-weight: 500;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+            color: var(--navy);
+            padding: 8px 14px;
+            border-radius: 3px;
+            transition: background .2s, color .2s;
+            position: relative;
+        }
+        nav a:hover, nav a.active {
+            background: var(--red);
+            color: var(--white);
+        }
+
+        .header-cta {
+            background: var(--red);
+            color: var(--white);
+            font-family: var(--font-head);
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: 12px 22px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: background .2s, transform .1s;
+            white-space: nowrap;
+        }
+        .header-cta:hover { background: var(--red-dark); transform: translateY(-1px); }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: 2px solid var(--navy);
+            border-radius: 4px;
+            padding: 8px 10px;
+            cursor: pointer;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .mobile-toggle span { display: block; width: 22px; height: 2px; background: var(--navy); transition: .3s; }
+
+        /* ─── CONTAINER ─── */
+        .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+        /* ─── HERO SLIDER ─── */
+        .hero {
+            position: relative;
+            height: 580px;
+            overflow: hidden;
+            background: var(--navy);
+        }
+        .slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+        .slide.active { opacity: 1; }
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+        .slide-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, rgba(26,34,51,.82) 40%, rgba(26,34,51,.3) 100%);
+        }
+        .slide-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            max-width: 1180px;
+            padding: 0 20px;
+        }
+        .slide-tag {
+            display: inline-block;
+            background: var(--red);
+            color: var(--white);
+            font-family: var(--font-head);
+            font-size: 0.78rem;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            margin-bottom: 16px;
+            border-radius: 2px;
+        }
+        .slide-content h1 {
+            font-family: var(--font-head);
+            font-size: clamp(2rem, 5vw, 3.4rem);
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.1;
+            max-width: 640px;
+            text-shadow: 0 2px 12px rgba(0,0,0,.3);
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: .02em;
+        }
+        .slide-content p {
+            color: rgba(255,255,255,.85);
+            font-size: 1.1rem;
+            max-width: 520px;
+            line-height: 1.6;
+            margin-bottom: 28px;
+        }
+        .slide-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+        .btn-primary {
+            background: var(--red);
+            color: var(--white);
+            font-family: var(--font-head);
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: 14px 28px;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background .2s, transform .15s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary:hover { background: var(--red-dark); transform: translateY(-2px); }
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(255,255,255,.7);
+            font-family: var(--font-head);
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: 12px 26px;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: border-color .2s, background .2s;
+        }
+        .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,.1); }
+
+        /* Slider controls */
+        .slider-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,.18);
+            border: 2px solid rgba(255,255,255,.4);
+            color: white;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            transition: background .2s;
+            z-index: 10;
+        }
+        .slider-arrow:hover { background: var(--red); border-color: var(--red); }
+        .slider-arrow.prev { left: 20px; }
+        .slider-arrow.next { right: 20px; }
+        .slider-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 8px;
+            z-index: 10;
+        }
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.4);
+            cursor: pointer;
+            transition: background .3s, transform .3s;
+            border: none;
+        }
+        .dot.active { background: var(--red); transform: scale(1.3); }
+
+        /* ─── QUICK CONTACT STRIP ─── */
+        .quick-strip {
+            background: var(--red);
+            padding: 0;
+        }
+        .quick-strip-inner {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .qs-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 20px 24px;
+            color: var(--white);
+            border-right: 1px solid rgba(255,255,255,.2);
+            transition: background .2s;
+        }
+        .qs-item:last-child { border-right: none; }
+        .qs-item:hover { background: rgba(0,0,0,.12); }
+        .qs-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.18);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .qs-text small { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: .08em; opacity: .8; }
+        .qs-text strong { display: block; font-family: var(--font-head); font-size: 1.05rem; letter-spacing: .02em; }
+
+        /* ─── SECTION TITLE ─── */
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-title .pre-tag {
+            display: inline-block;
+            color: var(--red);
+            font-family: var(--font-head);
+            font-size: 0.82rem;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            position: relative;
+            padding: 0 20px;
+        }
+        .section-title .pre-tag::before,
+        .section-title .pre-tag::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 30px;
+            height: 2px;
+            background: var(--red);
+            opacity: .5;
+        }
+        .section-title .pre-tag::before { right: 100%; }
+        .section-title .pre-tag::after { left: 100%; }
+        .section-title h2 {
+            font-family: var(--font-head);
+            font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+            color: var(--navy);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .02em;
+            line-height: 1.15;
+        }
+        .section-title p { color: var(--gray); margin-top: 12px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.65; }
+        .title-line {
+            width: 60px;
+            height: 4px;
+            background: var(--red);
+            margin: 14px auto 0;
+            border-radius: 2px;
+        }
+
+        /* ─── SERVICES ─── */
+        .services { padding: 80px 0; background: var(--off-white); }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+        .service-card {
+            background: var(--white);
+            border-radius: 6px;
+            padding: 32px 22px;
+            text-align: center;
+            box-shadow: 0 2px 16px rgba(0,0,0,.06);
+            border-top: 4px solid transparent;
+            transition: border-color .25s, transform .25s, box-shadow .25s;
+            cursor: default;
+        }
+        .service-card:hover {
+            border-color: var(--red);
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(192,57,43,.12);
+        }
+        .service-icon {
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #fff0ee, #ffe0dc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            color: var(--red);
+            margin: 0 auto 18px;
+            transition: background .25s, color .25s;
+        }
+        .service-card:hover .service-icon { background: var(--red); color: white; }
+        .service-card h3 {
+            font-family: var(--font-head);
+            font-size: 1.05rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+        .service-card p { font-size: 0.88rem; color: var(--gray); line-height: 1.6; }
+
+        /* ─── ABOUT ─── */
+        .about { padding: 80px 0; }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .about-img-wrap { position: relative; }
+        .about-img-wrap img { border-radius: 6px; box-shadow: 0 8px 30px rgba(0,0,0,.12); }
+        .exp-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 110px;
+            height: 110px;
+            background: var(--red);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(192,57,43,.4);
+        }
+        .exp-badge strong { font-family: var(--font-head); font-size: 2rem; line-height: 1; }
+        .exp-badge span { font-size: 0.7rem; text-transform: uppercase; letter-spacing: .08em; opacity: .9; }
+        .about-content h2 {
+            font-family: var(--font-head);
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            color: var(--navy);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .02em;
+            line-height: 1.15;
+            margin-bottom: 18px;
+        }
+        .about-content h2 span { color: var(--red); }
+        .about-content p { color: var(--gray); line-height: 1.72; margin-bottom: 16px; }
+        .about-checks { list-style: none; margin: 22px 0 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .about-checks li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: var(--text);
+            font-weight: 600;
+        }
+        .about-checks li i { color: var(--red); font-size: 0.85rem; }
+
+        /* ─── WHY US ─── */
+        .why-us {
+            padding: 80px 0;
+            background: var(--navy);
+            position: relative;
+            overflow: hidden;
+        }
+        .why-us::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(192,57,43,.15) 0%, transparent 70%);
+        }
+        .why-us .section-title h2 { color: white; }
+        .why-us .section-title p { color: rgba(255,255,255,.6); }
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 28px;
+        }
+        .why-card {
+            background: rgba(255,255,255,.06);
+            border: 1px solid rgba(255,255,255,.1);
+            border-radius: 6px;
+            padding: 30px 24px;
+            text-align: center;
+            transition: background .25s, border-color .25s;
+        }
+        .why-card:hover { background: rgba(192,57,43,.18); border-color: var(--red); }
+        .why-card i { font-size: 2.2rem; color: var(--red-light); margin-bottom: 14px; display: block; }
+        .why-card h3 { font-family: var(--font-head); font-size: 1rem; color: white; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 10px; }
+        .why-card p { font-size: 0.87rem; color: rgba(255,255,255,.6); line-height: 1.6; }
+
+        /* ─── ARTICLE ─── */
+        .article-section { padding: 80px 0; background: var(--off-white); }
+        .article-wrap {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .article-main {
+            background: var(--white);
+            border-radius: 6px;
+            box-shadow: 0 2px 20px rgba(0,0,0,.06);
+            overflow: hidden;
+        }
+        .article-header {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            padding: 36px 40px;
+            position: relative;
+        }
+        .article-header::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 4px;
+            background: var(--red);
+        }
+        .article-cat {
+            display: inline-block;
+            background: var(--red);
+            color: white;
+            font-size: 0.72rem;
+            font-family: var(--font-head);
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 2px;
+            margin-bottom: 14px;
+        }
+        .article-header h2 {
+            font-family: var(--font-head);
+            font-size: clamp(1.4rem, 3vw, 2rem);
+            color: white;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .02em;
+            line-height: 1.2;
+        }
+        .article-meta {
+            display: flex;
+            gap: 20px;
+            margin-top: 14px;
+            flex-wrap: wrap;
+        }
+        .article-meta span {
+            color: rgba(255,255,255,.6);
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .article-meta i { color: var(--red-light); }
+
+        .article-body { padding: 40px; }
+        .article-body p {
+            color: #444;
+            line-height: 1.78;
+            margin-bottom: 18px;
+            font-size: 0.97rem;
+        }
+        .article-body h3 {
+            font-family: var(--font-head);
+            font-size: 1.25rem;
+            color: var(--navy);
+            text-transform: uppercase;
+            letter-spacing: .03em;
+            margin: 32px 0 14px;
+            padding-left: 14px;
+            border-left: 4px solid var(--red);
+        }
+        .article-body h4 {
+            font-family: var(--font-head);
+            font-size: 1.05rem;
+            color: var(--navy-light);
+            margin: 22px 0 10px;
+            text-transform: uppercase;
+            letter-spacing: .03em;
+        }
+        .article-body ul {
+            list-style: none;
+            margin: 0 0 20px;
+            padding: 0;
+        }
+        .article-body ul li {
+            padding: 7px 0 7px 22px;
+            position: relative;
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.6;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .article-body ul li:last-child { border-bottom: none; }
+        .article-body ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 8px;
+            color: var(--red);
+            font-size: 0.8rem;
+        }
+        .article-body ol { padding-left: 20px; margin-bottom: 20px; }
+        .article-body ol li {
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 10px;
+            padding-left: 6px;
+        }
+        .article-body ol li::marker { color: var(--red); font-weight: 700; }
+        .tip-box {
+            background: linear-gradient(135deg, #fff6f5, #fff0ee);
+            border: 1px solid rgba(192,57,43,.2);
+            border-left: 4px solid var(--red);
+            border-radius: 4px;
+            padding: 20px 24px;
+            margin: 24px 0;
+        }
+        .tip-box strong { color: var(--red); font-family: var(--font-head); font-size: 0.88rem; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 8px; }
+        .tip-box p { margin: 0; font-size: 0.9rem; }
+        .cta-inline {
+            background: var(--navy);
+            border-radius: 6px;
+            padding: 28px 30px;
+            margin: 34px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .cta-inline p { color: rgba(255,255,255,.85); font-size: 1rem; margin: 0; }
+        .cta-inline strong { color: white; font-family: var(--font-head); font-size: 1.15rem; display: block; margin-bottom: 4px; }
+
+        /* ─── SIDEBAR ─── */
+        .sidebar { display: flex; flex-direction: column; gap: 28px; }
+        .sidebar-widget {
+            background: var(--white);
+            border-radius: 6px;
+            box-shadow: 0 2px 16px rgba(0,0,0,.06);
+            overflow: hidden;
+        }
+        .widget-title {
+            background: var(--navy);
+            color: white;
+            font-family: var(--font-head);
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            padding: 14px 20px;
+            border-left: 4px solid var(--red);
+        }
+        .widget-body { padding: 20px; }
+        .widget-body p { font-size: 0.88rem; color: var(--gray); line-height: 1.65; margin-bottom: 14px; }
+        .widget-contact-list { list-style: none; }
+        .widget-contact-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--light-gray);
+            font-size: 0.87rem;
+            color: var(--text);
+        }
+        .widget-contact-list li:last-child { border-bottom: none; }
+        .widget-contact-list i { color: var(--red); margin-top: 3px; flex-shrink: 0; width: 14px; }
+        .service-list { list-style: none; }
+        .service-list li { border-bottom: 1px solid var(--light-gray); }
+        .service-list li:last-child { border-bottom: none; }
+        .service-list a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 11px 0;
+            font-size: 0.9rem;
+            color: var(--text);
+            transition: color .2s;
+        }
+        .service-list a:hover { color: var(--red); }
+        .service-list a i { color: var(--red); font-size: 0.75rem; }
+
+        /* ─── CTA BANNER ─── */
+        .cta-banner {
+            padding: 70px 0;
+            background: linear-gradient(135deg, var(--red-dark) 0%, var(--red) 100%);
+            text-align: center;
+        }
+        .cta-banner h2 {
+            font-family: var(--font-head);
+            font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            margin-bottom: 14px;
+        }
+        .cta-banner p { color: rgba(255,255,255,.85); font-size: 1.05rem; margin-bottom: 30px; max-width: 550px; margin-left: auto; margin-right: auto; }
+        .cta-banner-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+        .btn-white {
+            background: white;
+            color: var(--red);
+            font-family: var(--font-head);
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: 14px 30px;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background .2s, box-shadow .2s;
+        }
+        .btn-white:hover { background: var(--off-white); box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+        .btn-outline-white {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255,255,255,.7);
+            font-family: var(--font-head);
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            padding: 12px 28px;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: border-color .2s, background .2s;
+        }
+        .btn-outline-white:hover { border-color: white; background: rgba(255,255,255,.1); }
+
+        /* ─── MAP ─── */
+        .map-section { padding: 0; }
+        .map-section iframe {
+            width: 100%;
+            height: 420px;
+            border: none;
+            display: block;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            background: var(--navy);
+            color: rgba(255,255,255,.7);
+            padding: 60px 0 0;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-logo { margin-bottom: 18px; }
+        .footer-logo img { height: 54px; filter: brightness(0) invert(1); opacity: .85; }
+        .footer-col p { font-size: 0.87rem; line-height: 1.7; }
+        .footer-col h4 {
+            font-family: var(--font-head);
+            font-size: 0.95rem;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--red);
+            display: inline-block;
+        }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 9px; }
+        .footer-links a {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,.6);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: color .2s;
+        }
+        .footer-links a::before {
+            content: '\f054';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            font-size: 0.65rem;
+            color: var(--red);
+        }
+        .footer-links a:hover { color: white; }
+        .footer-contact-list { list-style: none; }
+        .footer-contact-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.87rem;
+            margin-bottom: 14px;
+            line-height: 1.55;
+        }
+        .footer-contact-list i { color: var(--red-light); margin-top: 3px; flex-shrink: 0; width: 14px; }
+        .footer-contact-list a { color: rgba(255,255,255,.7); }
+        .footer-contact-list a:hover { color: white; }
+        .social-links { display: flex; gap: 10px; margin-top: 18px; }
+        .social-links a {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.85rem;
+            transition: background .2s;
+        }
+        .social-links a:hover { background: var(--red); }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,.1);
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 0.82rem;
+        }
+        .footer-bottom a { color: rgba(255,255,255,.6); }
+        .footer-bottom a:hover { color: white; }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 992px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .about-img-wrap { max-width: 500px; margin: 0 auto; }
+            .article-wrap { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .quick-strip-inner { grid-template-columns: 1fr; }
+            .qs-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.2); }
+            .qs-item:last-child { border-bottom: none; }
+        }
+        @media (max-width: 768px) {
+            nav { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: white; box-shadow: 0 8px 20px rgba(0,0,0,.1); padding: 10px; }
+            nav.open { display: flex; }
+            nav a { width: 100%; text-align: left; }
+            .mobile-toggle { display: flex; }
+            .header-inner { position: relative; flex-wrap: wrap; }
+            .hero { height: 480px; }
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .why-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr; }
+            .header-cta { display: none; }
+            .exp-badge { width: 90px; height: 90px; bottom: -15px; right: -10px; }
+            .article-body { padding: 24px; }
+            .article-header { padding: 24px; }
+        }
+        @media (max-width: 480px) {
+            .services-grid { grid-template-columns: 1fr; }
+            .why-grid { grid-template-columns: 1fr; }
+            .about-checks { grid-template-columns: 1fr; }
+            .slide-content h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container">
+        <div class="tb-left">
+            <span><i class="fas fa-phone-alt"></i> <a href="tel:+14162345678">+14162345678</a></span>
+            <span><i class="fas fa-envelope"></i> <a href="mailto:adeelshxhzad@gmail.com">adeelshxhzad@gmail.com</a></span>
+        </div>
+        <div class="tb-right">
+            <span><i class="fas fa-map-marker-alt"></i> 39 Danforth Rd, Scarborough, ON M1L 0J6</span>
+            <span><i class="fas fa-clock"></i> 24/7 Emergency Service</span>
+        </div>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <img src="https://torontohavcrepair.com/wp-content/uploads/2026/03/hvac-repair-logo.webp" alt="Toronto HVAC Repair Logo – HVAC Repair Toronto" width="200" height="60">
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="mainNav">
+                <a href="#home" class="active">Home</a>
+                <a href="https://torontohavcrepair.com/services/">Services</a>
+                <a href="https://torontohavcrepair.com/about-us/">About</a>
+                <a href="#article">Blog</a>
+                <a href="https://torontohavcrepair.com/contact/">Contact</a>
+            </nav>
+            <a href="tel:+14162345678" class="header-cta">
+                <i class="fas fa-phone-alt"></i> Call Now
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- HERO SLIDER -->
+<section class="hero" id="home">
+    <div class="slide active">
+        <img src="https://torontohavcrepair.com/wp-content/uploads/2026/03/Slide-03.webp" alt="HVAC Repair Toronto – Professional Heating & Cooling Services" loading="eager">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+            <span class="slide-tag"><i class="fas fa-star"></i> Toronto's #1 HVAC Experts</span>
+            <h1>Trusted HVAC Repair Toronto & GTA</h1>
+            <p>Fast, reliable heating and cooling repair by certified technicians. Available 24/7 for emergency HVAC repair near you across Scarborough and Greater Toronto Area.</p>
+            <div class="slide-btns">
+                <a href="tel:+14162345678" class="btn-primary"><i class="fas fa-phone-alt"></i> Call Now – Free Quote</a>
+                <a href="https://torontohavcrepair.com/services/" class="btn-outline"><i class="fas fa-tools"></i> Our Services</a>
+            </div>
+        </div>
+    </div>
+    <div class="slide">
+        <img src="https://torontohavcrepair.com/wp-content/uploads/2026/03/Slide-01.webp" alt="HVAC Repair Near Me – Furnace & AC Specialists Toronto" loading="lazy">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+            <span class="slide-tag"><i class="fas fa-snowflake"></i> Winter Ready HVAC Services</span>
+            <h1>Winter HVAC Repair Near Me – Fast Response</h1>
+            <p>Don't let the cold leave you stranded. Our HVAC technicians are dispatched quickly across Toronto, Scarborough, and the GTA with same-day service guaranteed.</p>
+            <div class="slide-btns">
+                <a href="tel:+14162345678" class="btn-primary"><i class="fas fa-bolt"></i> Emergency Service</a>
+                <a href="https://torontohavcrepair.com/services/" class="btn-outline"><i class="fas fa-book-open"></i> Winter HVAC Tips</a>
+            </div>
+        </div>
+    </div>
+    <button class="slider-arrow prev" id="prevSlide" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-arrow next" id="nextSlide" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots">
+        <button class="dot active" aria-label="Slide 1"></button>
+        <button class="dot" aria-label="Slide 2"></button>
+    </div>
+</section>
+
+<!-- QUICK CONTACT STRIP -->
+<div class="quick-strip">
+    <div class="container">
+        <div class="quick-strip-inner">
+            <a href="tel:+14162345678" class="qs-item">
+                <div class="qs-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="qs-text">
+                    <small>Call Us Anytime 24/7</small>
+                    <strong>+14378760034</strong>
+                </div>
+            </a>
+            <a href="mailto:info@torontohavcrepair.com" class="qs-item">
+                <div class="qs-icon"><i class="fas fa-envelope"></i></div>
+                <div class="qs-text">
+                    <small>Email Us Today</small>
+                    <strong>info@torontohavcrepair.com</strong>
+                </div>
+            </a>
+            <div class="qs-item">
+                <div class="qs-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="qs-text">
+                    <small>Our Location – Scarborough</small>
+                    <strong>39 Danforth Rd, ON M1L 0J6</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+    <div class="container">
+        <div class="section-title">
+            <span class="pre-tag">What We Do</span>
+            <h2>Expert HVAC Repair Toronto Services</h2>
+            <div class="title-line"></div>
+            <p>From furnace breakdowns to AC failures, our certified HVAC technicians deliver fast, professional repair services throughout Toronto and the GTA.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-fire"></i></div>
+                <h3>Furnace Repair</h3>
+                <p>Fast diagnosis and repair of all furnace makes and models. We restore heat quickly in Toronto winters.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-snowflake"></i></div>
+                <h3>AC Repair & Service</h3>
+                <p>Expert air conditioner repair, refrigerant recharge, and seasonal tune-ups across the GTA.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-wind"></i></div>
+                <h3>Heat Pump Services</h3>
+                <p>Installation, repair, and maintenance of heat pump systems for year-round energy efficiency.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-filter"></i></div>
+                <h3>Duct Cleaning</h3>
+                <p>Professional air duct cleaning to improve indoor air quality and HVAC system performance.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-thermometer-half"></i></div>
+                <h3>Thermostat Repair</h3>
+                <p>Smart and conventional thermostat installation, programming, and troubleshooting services.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-bolt"></i></div>
+                <h3>Emergency HVAC</h3>
+                <p>24/7 emergency HVAC repair near you in Toronto. Same-day service for urgent heating and cooling issues.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-img-wrap">
+                <img src="https://torontohavcrepair.com/wp-content/uploads/2026/03/Slide-01.webp" alt="HVAC Repair Toronto – Certified Technicians at Work" loading="lazy">
+                <div class="exp-badge">
+                    <strong>15+</strong>
+                    <span>Years<br>Serving<br>Toronto</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="pre-tag" style="display:inline-block;color:var(--red);font-family:var(--font-head);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;">About Us</div>
+                <h2>Your Trusted <span>HVAC Repair</span> Specialists in Toronto</h2>
+                <p>Toronto HVAC Repair has been serving homeowners and businesses across Scarborough, East York, North York, and the Greater Toronto Area for over 15 years. We specialize in all aspects of HVAC repair, maintenance, and installation.</p>
+                <p>Our team of licensed and insured technicians delivers honest, transparent service at competitive prices. Whether you need emergency furnace repair in January or AC service in July, we're the HVAC repair near you that responds fast.</p>
+                <ul class="about-checks">
+                    <li><i class="fas fa-check-circle"></i> Licensed & Insured</li>
+                    <li><i class="fas fa-check-circle"></i> 24/7 Emergency</li>
+                    <li><i class="fas fa-check-circle"></i> All Brands Serviced</li>
+                    <li><i class="fas fa-check-circle"></i> Free Estimates</li>
+                    <li><i class="fas fa-check-circle"></i> Upfront Pricing</li>
+                    <li><i class="fas fa-check-circle"></i> Satisfaction Guaranteed</li>
+                </ul>
+                <a href="tel:+14162345678" class="btn-primary"><i class="fas fa-phone-alt"></i> Book a Service Call</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us">
+    <div class="container">
+        <div class="section-title">
+            <span class="pre-tag" style="color:rgba(255,255,255,.6);">Why Choose Us</span>
+            <h2>The Toronto HVAC Repair Difference</h2>
+            <div class="title-line"></div>
+            <p>Thousands of Toronto homeowners trust us for reliable HVAC repair near them. Here's why.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card">
+                <i class="fas fa-clock"></i>
+                <h3>Same-Day Service</h3>
+                <p>We dispatch HVAC technicians across Toronto and Scarborough quickly, often within hours of your call.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-certificate"></i>
+                <h3>Certified Technicians</h3>
+                <p>All our HVAC repair specialists are licensed, certified, and continuously trained on the latest systems.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-dollar-sign"></i>
+                <h3>Transparent Pricing</h3>
+                <p>No hidden fees. We provide upfront quotes so you know exactly what your HVAC repair will cost.</p>
+            </div>
+            <div class="why-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Warranty on Work</h3>
+                <p>We stand behind every HVAC repair with a labour and parts warranty for your peace of mind.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ARTICLE SECTION -->
+<section class="article-section" id="article">
+    <div class="container">
+        <div class="section-title">
+            <span class="pre-tag">HVAC Blog</span>
+            <h2>Winter HVAC Maintenance Tips for Toronto Homeowners</h2>
+            <div class="title-line"></div>
+        </div>
+        <div class="article-wrap">
+            <!-- MAIN ARTICLE -->
+            <article class="article-main" itemscope itemtype="https://schema.org/Article">
+                <div class="article-header">
+                    <span class="article-cat"><i class="fas fa-snowflake"></i> Winter HVAC Guide</span>
+                    <h2 itemprop="headline">Winter HVAC Maintenance Tips for Toronto Homeowners: Keep Your System Running All Season</h2>
+                    <div class="article-meta">
+                        <span itemprop="author" itemscope itemtype="https://schema.org/Person"><i class="fas fa-user-tie"></i> <span itemprop="name">Toronto HVAC Repair Team</span></span>
+                        <span><i class="fas fa-map-marker-alt"></i> Scarborough, Toronto</span>
+                        <span><i class="fas fa-tags"></i> HVAC Repair Toronto, HVAC Repair Near Me</span>
+                    </div>
+                </div>
+                <div class="article-body" itemprop="articleBody">
+
+                    <p>As temperatures in Toronto plunge below freezing every winter, your home's HVAC system becomes the most critical appliance you own. A well-maintained furnace and heating system doesn't just keep you comfortable — it protects your home, your pipes, and your family. At <strong>Toronto HVAC Repair</strong>, we've responded to thousands of winter emergency calls that could have been prevented with simple maintenance. This comprehensive guide gives Toronto homeowners the knowledge to prepare their HVAC systems before the cold season hits hard.</p>
+
+                    <div class="tip-box">
+                        <strong><i class="fas fa-lightbulb"></i> Pro Tip from Our Technicians</strong>
+                        <p>The best time to schedule HVAC maintenance in Toronto is September–October, before the first hard freeze. Don't wait for a breakdown — preventive maintenance costs a fraction of emergency HVAC repair near you in the middle of a January cold snap.</p>
+                    </div>
+
+                    <h3>1. Schedule a Professional HVAC Inspection Before Winter</h3>
+                    <p>The single most important step any Toronto homeowner can take is booking a professional HVAC inspection before winter. A certified technician — like those on our team at Toronto HVAC Repair — will inspect every component of your heating system including the heat exchanger, burners, blower motor, electrical connections, and safety controls.</p>
+                    <p>During an inspection, our technicians check for:</p>
+                    <ul>
+                        <li>Cracked or damaged heat exchangers that could leak carbon monoxide</li>
+                        <li>Worn belts and bearings that cause noise and reduce efficiency</li>
+                        <li>Dirty burners that increase fuel consumption and reduce heat output</li>
+                        <li>Faulty ignition systems that may fail on the coldest nights</li>
+                        <li>Refrigerant issues in heat pump systems serving Toronto homes</li>
+                        <li>Electrical problems that could pose fire or safety hazards</li>
+                    </ul>
+                    <p>A professional tune-up extends your equipment's lifespan and can cut energy bills by 10–15%. For homeowners in Scarborough and across the GTA, this is especially important given how long and severe Toronto winters can be.</p>
+
+                    <h3>2. Replace or Clean Your HVAC Air Filter</h3>
+                    <p>This is the simplest and most overlooked maintenance task in HVAC care. A clogged air filter forces your furnace or air handler to work harder, consuming more energy, increasing wear and tear, and ultimately leading to breakdowns that require an <strong>HVAC repair near me</strong> call in the dead of winter.</p>
+
+                    <h4>Filter Replacement Guidelines for Toronto Homes:</h4>
+                    <ul>
+                        <li><strong>1-inch standard filters:</strong> Replace every 1–2 months during heavy use</li>
+                        <li><strong>4-inch media filters:</strong> Replace every 6–12 months</li>
+                        <li><strong>HEPA filters:</strong> Inspect monthly, replace as recommended by manufacturer</li>
+                        <li><strong>Homes with pets or allergies:</strong> Replace filters more frequently for better indoor air quality</li>
+                    </ul>
+                    <p>When replacing your filter, always check the MERV rating. A MERV 8–11 filter offers an excellent balance between air quality and airflow for most Toronto homes. Filters rated too high can restrict airflow and strain your system.</p>
+
+                    <h3>3. Inspect and Clear Your HVAC Vents and Registers</h3>
+                    <p>Walk through every room in your home and check that supply and return air vents are not blocked by furniture, curtains, rugs, or stored items. Blocked vents create pressure imbalances in your duct system, reducing efficiency and potentially causing your furnace to short-cycle — turning on and off more frequently than normal, which accelerates wear.</p>
+                    <p>Also check your outdoor HVAC equipment. Snow, ice, and debris can accumulate around your furnace's combustion air intake and exhaust flue pipes (typically PVC pipes at the side or back of your home). Keep these clear at all times during winter. A blocked flue is a serious safety hazard that triggers furnace lockouts and can cause dangerous carbon monoxide buildup indoors.</p>
+
+                    <div class="cta-inline">
+                        <div>
+                            <strong>Need HVAC Repair in Toronto This Winter?</strong>
+                            <p>Our certified technicians serve Scarborough, East York, North York, and all of the GTA. Fast response, transparent pricing.</p>
+                        </div>
+                        <a href="tel:+14162345678" class="btn-primary" style="flex-shrink:0;"><i class="fas fa-phone-alt"></i> Call Now</a>
+                    </div>
+
+                    <h3>4. Test Your Thermostat Before the Cold Arrives</h3>
+                    <p>Switch your thermostat from cooling to heating mode and raise the set temperature several degrees above room temperature. Your furnace should ignite and begin blowing warm air within a minute or two. If nothing happens — or if you hear clicking without ignition — it's time to call a professional for <strong>HVAC repair in Toronto</strong>.</p>
+
+                    <h4>Smart Thermostat Benefits for Toronto Homeowners:</h4>
+                    <ul>
+                        <li>Program setback temperatures for when you're at work or sleeping — saving 10–20% on heating bills</li>
+                        <li>Receive alerts on your phone if indoor temperature drops unexpectedly (pipe freeze protection)</li>
+                        <li>Monitor your HVAC system's run time and efficiency remotely</li>
+                        <li>Some models qualify for rebates from Enbridge Gas or Toronto Hydro programs</li>
+                    </ul>
+                    <p>If your thermostat is more than 10 years old or uses mercury switches, consider upgrading to a programmable or smart model. Our HVAC technicians can install and program a thermostat as part of any service visit.</p>
+
+                    <h3>5. Inspect Your Furnace Flame and Pilot Light</h3>
+                    <p>On a gas furnace, observe the burner flame through the sight glass or by removing the furnace panel. A healthy flame is steady and predominantly blue, with possibly a small orange tip. A flame that is yellow, orange, wavy, or unsteady indicates incomplete combustion — a serious condition that can produce carbon monoxide and requires immediate <strong>HVAC repair in Toronto</strong> by a qualified gas technician.</p>
+                    <p>Older furnaces with standing pilot lights should also be inspected. If the pilot repeatedly goes out, the thermocouple (the safety sensor) may be dirty or worn and should be replaced. Never attempt to repair gas components yourself — always call a licensed HVAC repair professional in Toronto.</p>
+
+                    <h3>6. Check Carbon Monoxide and Smoke Detectors</h3>
+                    <p>With furnaces and gas appliances running continuously through a Toronto winter, working carbon monoxide (CO) detectors are absolutely essential. CO is colourless and odourless — you cannot detect it without a monitor. Install CO detectors on every floor of your home, particularly near sleeping areas and near your furnace room.</p>
+                    <ul>
+                        <li>Test all CO and smoke detectors monthly by pressing the test button</li>
+                        <li>Replace batteries annually or use 10-year sealed battery detectors</li>
+                        <li>Replace the entire CO detector unit every 5–7 years regardless of battery status</li>
+                        <li>If your CO alarm sounds, evacuate immediately and call 911 — do not re-enter until cleared</li>
+                    </ul>
+
+                    <div class="tip-box">
+                        <strong><i class="fas fa-exclamation-triangle"></i> Safety Warning</strong>
+                        <p>Never use a gas stove, oven, barbecue, or portable generator indoors for heating during a power outage. These produce lethal amounts of carbon monoxide within minutes. Call our emergency HVAC repair line — we're available 24/7 across Toronto and Scarborough.</p>
+                    </div>
+
+                    <h3>7. Seal Drafts and Improve Home Insulation</h3>
+                    <p>Your HVAC system's performance is directly tied to how well your home is insulated and sealed. Even the most efficient furnace cannot compensate for heat loss through gaps around windows, doors, electrical outlets, and attic hatches. Before winter, conduct a simple draft test by holding a candle or incense stick near window frames, door edges, and baseboards on a windy day. Any flame flicker reveals an air leak.</p>
+                    <p>Simple weatherstripping and caulking projects can reduce your heating load by 15–25%, directly extending the life of your HVAC system and reducing how often it runs. Less runtime means less wear — and fewer calls for <strong><a href="https://torontohavcrepair.com/">HVAC repair near me</a></strong> over the life of your equipment.</p>
+
+                    <h3>8. Clear and Inspect Your Home's Ductwork</h3>
+                    <p>Leaky or poorly insulated ducts can waste 20–30% of the heat your furnace produces before it even reaches your living spaces. In older Toronto homes — particularly those in Scarborough built before the 1990s — ductwork may have separated joints, holes from pest damage, or inadequate insulation in unconditioned spaces like garages and crawlspaces.</p>
+                    <p>Signs your ducts may need attention:</p>
+                    <ul>
+                        <li>Some rooms are noticeably colder than others despite the furnace running</li>
+                        <li>Unusually high gas or electricity bills for your home size</li>
+                        <li>Dust accumulation near supply registers despite regular filter changes</li>
+                        <li>The furnace runs continuously but struggles to maintain set temperature</li>
+                    </ul>
+                    <p>Professional duct sealing and insulation is a worthwhile investment that pairs perfectly with a new HVAC system or furnace upgrade.</p>
+
+                    <h3>9. Prepare Your Heat Pump for Winter Operation</h3>
+                    <p>Heat pumps are increasingly popular in Toronto homes for their energy efficiency. Unlike furnaces, heat pumps extract heat from outdoor air — even in cold weather. However, they require specific winter preparation:</p>
+                    <ul>
+                        <li>Ensure the outdoor unit is elevated and has clearance from anticipated snow accumulation</li>
+                        <li>Never cover or block the outdoor heat pump unit — it needs airflow even in winter</li>
+                        <li>Check that the defrost cycle is functioning — ice buildup on the coil is normal but should clear within 15–30 minutes</li>
+                        <li>Confirm your backup heat source (electric strips or gas furnace) is operational for extreme cold days below –15°C</li>
+                        <li>Schedule a refrigerant check if heating capacity seems reduced in cold weather</li>
+                    </ul>
+
+                    <h3>10. Know When to Call for Professional HVAC Repair in Toronto</h3>
+                    <p>While preventive maintenance goes a long way, Toronto homeowners should know the warning signs that indicate your system needs professional attention before a complete breakdown occurs:</p>
+                    <ol>
+                        <li><strong>Unusual noises</strong> — banging, squealing, rattling, or grinding sounds from your furnace or air handler</li>
+                        <li><strong>Short cycling</strong> — furnace turns on and off more frequently than usual without fully heating your home</li>
+                        <li><strong>Increased energy bills</strong> — a sudden spike in gas or electricity usage without a change in habits</li>
+                        <li><strong>Weak or no airflow</strong> — reduced air coming from vents despite the fan running</li>
+                        <li><strong>Yellow or orange flame</strong> — as discussed above, this requires immediate professional attention</li>
+                        <li><strong>Water leaks near the furnace</strong> — condensation issues or heat exchanger problems</li>
+                        <li><strong>Age of the system</strong> — furnaces older than 15–20 years may need replacement rather than repeated repairs</li>
+                    </ol>
+
+                    <h3>Why Toronto Homeowners Choose Toronto HVAC Repair</h3>
+                    <p>When you search for <strong>HVAC repair near me</strong> during a Toronto winter, you need a company that responds fast, prices fairly, and fixes it right the first time. Our certified technicians serve all of Scarborough, East York, North York, Etobicoke, Mississauga, and the surrounding GTA with same-day and emergency service.</p>
+                    <p>We work on all makes and models of furnaces, air conditioners, and heat pumps — from Lennox and Carrier to Bryant, Trane, Goodman, and beyond. Our team provides upfront pricing before any work begins, and we back every repair with our workmanship guarantee.</p>
+
+                    <div class="cta-inline">
+                        <div>
+                            <strong>Schedule Your Winter HVAC Maintenance Today</strong>
+                            <p>Don't wait for a breakdown. Book your pre-winter HVAC inspection with Toronto's trusted heating and cooling specialists.</p>
+                        </div>
+                        <a href="tel:+14162345678" class="btn-primary" style="flex-shrink:0;"><i class="fas fa-calendar-check"></i> Book Now</a>
+                    </div>
+
+                    <h3>Final Thoughts: Protect Your Toronto Home This Winter</h3>
+                    <p>A little winter HVAC maintenance goes a long way toward keeping your family comfortable, your home safe, and your energy bills in check throughout the long Toronto cold season. Replace filters regularly, keep vents clear, test your thermostat, and schedule a professional inspection before the temperatures drop.</p>
+                    <p>For any HVAC issues that go beyond basic maintenance — from furnace ignition failures and heat pump problems to emergency heating repairs — trust the experienced team at <strong>Toronto HVAC Repair</strong>. We're located at 39 Danforth Road, Scarborough, and we serve homeowners across the entire GTA 24 hours a day, 7 days a week.</p>
+                    <p><strong>Call us today at (416) 234-5678</strong> for your free estimate or to book your pre-winter HVAC inspection. We're the <strong>HVAC repair Toronto</strong> homeowners have trusted for over 15 years.</p>
+
+                </div>
+            </article>
+
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <div class="sidebar-widget">
+                    <div class="widget-title"><i class="fas fa-phone-alt" style="margin-right:8px;color:var(--red-light)"></i> Contact Us</div>
+                    <div class="widget-body">
+                        <p>Need HVAC repair in Toronto? Our certified technicians are ready to help 24/7.</p>
+                        <ul class="widget-contact-list">
+                            <li><i class="fas fa-phone-alt"></i> <span><strong><a href="tel:+14162345678">(416) 234-5678</a></strong></span></li>
+                            <li><i class="fas fa-envelope"></i> <span><a href="mailto:adeelshxhzad@gmail.com">adeelshxhzad@gmail.com</a></span></li>
+                            <li><i class="fas fa-map-marker-alt"></i> <span>39 Danforth Road, Scarborough, ON M1L 0J6, Canada</span></li>
+                            <li><i class="fas fa-clock"></i> <span>24/7 Emergency HVAC Repair Available</span></li>
+                        </ul>
+                        <a href="tel:+14162345678" class="btn-primary" style="width:100%;justify-content:center;margin-top:12px;">
+                            <i class="fas fa-phone-alt"></i> Call Now – Free Estimate
+                        </a>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget">
+                    <div class="widget-title"><i class="fas fa-tools" style="margin-right:8px;color:var(--red-light)"></i> Our HVAC Services</div>
+                    <div class="widget-body" style="padding-top:8px;padding-bottom:8px;">
+                        <ul class="service-list">
+                            <li><a href="https://torontohavcrepair.com/">Furnace Repair Toronto <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/air-conditioning-repair-toronto/">AC Repair & Service <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/water-heater-repair-toronto/">Heat Pump Installation & Repair <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/air-conditioner-cleaning-toronto/">Air Duct Cleaning <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#services">Thermostat Installation <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#services">Emergency HVAC Repair <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/">HVAC Maintenance Plans <i class="fas fa-chevron-right"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget">
+                    <div class="widget-title"><i class="fas fa-map-marker-alt" style="margin-right:8px;color:var(--red-light)"></i> Areas We Serve</div>
+                    <div class="widget-body">
+                        <p>Searching for <strong>HVAC repair near me</strong> in the GTA? We serve:</p>
+                        <ul class="service-list">
+                            <li><a href="#">Scarborough HVAC Repair <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#">East York HVAC Service <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#">North York HVAC Repair <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#">Etobicoke HVAC Service <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#">Mississauga HVAC Repair <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#">Markham HVAC Service <i class="fas fa-chevron-right"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+    <div class="container">
+        <h2><i class="fas fa-snowflake"></i> Don't Get Left in the Cold</h2>
+        <p>Schedule your winter HVAC inspection or call for emergency heating repair in Toronto today. Fast response across all of Scarborough and the GTA.</p>
+        <div class="cta-banner-btns">
+            <a href="tel:+14162345678" class="btn-white"><i class="fas fa-phone-alt"></i> (416) 234-5678 – Call Now</a>
+            <a href="mailto:adeelshxhzad@gmail.com" class="btn-outline-white"><i class="fas fa-envelope"></i> Email Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- GOOGLE MAPS -->
+<section class="map-section" id="contact">
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d307349.6972538925!2d-79.50289550000001!3d43.67078645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xedda37c541b0101%3A0x44883fe818291099!2sHvac%20Repair%20Toronto%20-%20Plumbing%2C%20Heating%20%26%20AC%20Repair%20in%20Toronto!5e1!3m2!1sen!2s!4v1777805677559!5m2!1sen!2s"
+        width="100%"
+        height="420"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Toronto HVAC Repair Location – 39 Danforth Road, Scarborough, ON">
+    </iframe>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="https://torontohavcrepair.com/wp-content/uploads/2026/03/hvac-repair-logo.webp" alt="Toronto HVAC Repair Logo" width="160" height="48">
+                </div>
+                <p>Toronto HVAC Repair is your trusted local HVAC contractor serving Scarborough and the Greater Toronto Area. Certified technicians, 24/7 service, and upfront pricing — every time.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Google Business"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>HVAC Services</h4>
+                        <ul class="footor-link">
+                            <li><a href="https://torontohavcrepair.com/">Furnace Repair Toronto <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/air-conditioning-repair-toronto/">AC Repair & Service <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/water-heater-repair-toronto/">Heat Pump Installation & Repair <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/air-conditioner-cleaning-toronto/">Air Duct Cleaning <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#services">Thermostat Installation <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="#services">Emergency HVAC Repair <i class="fas fa-chevron-right"></i></a></li>
+                            <li><a href="https://torontohavcrepair.com/">HVAC Maintenance Plans <i class="fas fa-chevron-right"></i></a></li>
+                        </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Service Areas</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Scarborough</a></li>
+                    <li><a href="#">East York</a></li>
+                    <li><a href="#">North York</a></li>
+                    <li><a href="#">Etobicoke</a></li>
+                    <li><a href="#">Mississauga</a></li>
+                    <li><a href="#">Markham & Pickering</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> <span>39 Danforth Road, Scarborough, ON M1L 0J6, Canada</span></li>
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+14162345678">(416) 234-5678</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@torontohavcrepair.com">info@torontohavcrepair.com</a></li>
+                    <li><i class="fas fa-clock"></i> <span>24/7 Emergency HVAC Repair</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Toronto HVAC Repair. All Rights Reserved. | HVAC Repair Toronto | HVAC Repair Near Me</p>
+            <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="https://torontohavcrepair.com">torontohavcrepair.com</a></p>
+        </div>
+    </div>
+</footer>
+
+<!-- Schema.org Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Toronto HVAC Repair",
+  "url": "https://torontohavcrepair.com",
+  "logo": "https://torontohavcrepair.com/wp-content/uploads/2026/03/hvac-repair-logo.webp",
+  "image": "https://torontohavcrepair.com/wp-content/uploads/2026/03/Slide-03.webp",
+  "description": "Expert HVAC Repair Toronto and Near Me. Furnace, AC, heat pump & duct services in Scarborough & GTA. 24/7 emergency HVAC repair.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "39 Danforth Road",
+    "addressLocality": "Scarborough",
+    "addressRegion": "ON",
+    "postalCode": "M1L 0J6",
+    "addressCountry": "CA"
+  },
+  "telephone": "+14162345678",
+  "email": "info@torontohavcrepair.com",
+  "openingHours": "Mo-Su 00:00-23:59",
+  "areaServed": ["Toronto", "Scarborough", "East York", "North York", "Etobicoke", "Mississauga", "GTA"],
+  "sameAs": ["https://torontohavcrepair.com"]
+}
+</script>
+
+<script>
+    // Mobile nav toggle
+    const toggle = document.getElementById('mobileToggle');
+    const nav = document.getElementById('mainNav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+
+    // Hero Slider
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    let current = 0, timer;
+
+    function goTo(n) {
+        slides[current].classList.remove('active');
+        dots[current].classList.remove('active');
+        current = (n + slides.length) % slides.length;
+        slides[current].classList.add('active');
+        dots[current].classList.add('active');
+    }
+
+    function startTimer() {
+        clearInterval(timer);
+        timer = setInterval(() => goTo(current + 1), 5500);
+    }
+
+    document.getElementById('prevSlide').addEventListener('click', () => { goTo(current - 1); startTimer(); });
+    document.getElementById('nextSlide').addEventListener('click', () => { goTo(current + 1); startTimer(); });
+    dots.forEach((dot, i) => dot.addEventListener('click', () => { goTo(i); startTimer(); }));
+    startTimer();
+
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+            const target = document.querySelector(a.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                nav.classList.remove('open');
+            }
+        });
+    });
+
+    // Active nav highlight on scroll
+    const sections = document.querySelectorAll('section[id], div[id]');
+    const navLinks = document.querySelectorAll('nav a');
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(s => {
+            if (window.scrollY >= s.offsetTop - 100) current = s.getAttribute('id');
+        });
+        navLinks.forEach(a => {
+            a.classList.remove('active');
+            if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>
